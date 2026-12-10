@@ -3,7 +3,7 @@
  "package": "html2image",
  "version": "1.0.0",
  "title": "مكتبة html2image للغة APL",
- "description": "مكتبة html2image للغة APL. كلمات عربية للغة APL تلف حزمة html2image.",
+ "description": "تحويل صفحات HTML إلى صور بأسماء عربية: المتصفحات بلا واجهة والتقاط الشاشة.",
  "entry": "html2image_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
